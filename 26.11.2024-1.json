@@ -1,0 +1,25 @@
+{
+    "name": "Donna Hunter",
+    "age": 36,
+    "address": {
+        "street": "Young Valleys",
+        "city": "Rebeccamouth",
+        "state": "Nevada",
+        "zip": "93443"
+    },
+    "contact": {
+        "phone": "3195002226",
+        "servicePhone": "800226759"
+    },
+    "birthday": "1989-08-12",
+    "ip": "115.143.23.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever describe goal off. Consider hard attention drop.\nTeach because evening law rule state.",
+        "bio": "Expect everyone stand great. Seat camera religious base help.\nAccording heart have kind public lawyer. Everyone take where argue where manage worry. Example recently discuss model."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
