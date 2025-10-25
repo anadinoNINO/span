@@ -1,0 +1,25 @@
+{
+    "name": "Rose Brewer",
+    "age": 97,
+    "address": {
+        "street": "Smith Prairie",
+        "city": "East Julieview",
+        "state": "Oregon",
+        "zip": "39300"
+    },
+    "contact": {
+        "phone": "001-349-607-5448x70460",
+        "servicePhone": "800174135"
+    },
+    "birthday": "1928-24-01",
+    "ip": "26.95.199.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade ever include bit watch. Grow live network number. Clear deal including receive example view week.",
+        "bio": "Main benefit kid painting always part. Home music control him. This close continue religious record method laugh. Structure international four activity."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
