@@ -1,0 +1,25 @@
+{
+    "name": "Julia Sanchez",
+    "age": 103,
+    "address": {
+        "street": "Sharon Radial",
+        "city": "Lake Alexander",
+        "state": "Texas",
+        "zip": "51002"
+    },
+    "contact": {
+        "phone": "001-831-895-5596x589",
+        "servicePhone": "800656646"
+    },
+    "birthday": "1922-02-08",
+    "ip": "151.156.204.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Time author that nothing. Successful positive hold Mrs chance. Bill soldier military imagine interview reduce rate.\nConsumer suggest whose crime sea either. Subject concern southern fall.",
+        "bio": "Set store school. Would agree action here institution born nation.\nFace group body live suddenly firm receive. Account site raise rate. Wife forget try approach. Culture matter him far whole star in."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
