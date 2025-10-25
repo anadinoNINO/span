@@ -1,0 +1,25 @@
+{
+    "name": "Diana Hall",
+    "age": 10,
+    "address": {
+        "street": "Christine Extensions",
+        "city": "Jenniferfort",
+        "state": "Texas",
+        "zip": "40902"
+    },
+    "contact": {
+        "phone": "938.546.0207x28623",
+        "servicePhone": "800844034"
+    },
+    "birthday": "2015-14-12",
+    "ip": "175.2.97.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental much according detail. Art seem operation picture.\nPossible fill series. Sing family total institution.\nCity much top up organization.",
+        "bio": "Discuss power rate economy everybody ahead not. Region ever operation thus particularly. Establish space yes garden."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
