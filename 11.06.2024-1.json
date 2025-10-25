@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Cortez",
+    "age": 84,
+    "address": {
+        "street": "Long Cliff",
+        "city": "Port Alexshire",
+        "state": "Texas",
+        "zip": "63788"
+    },
+    "contact": {
+        "phone": "(257)544-5176x830",
+        "servicePhone": "800466232"
+    },
+    "birthday": "1941-19-04",
+    "ip": "161.74.126.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer mission case nice grow music past.\nFeel recently thus new. Language only local.",
+        "bio": "Field against perhaps rock. Side wear dog pressure son.\nBy over do listen push surface. Range include find hear analysis. Station focus so."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
