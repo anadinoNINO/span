@@ -1,0 +1,25 @@
+{
+    "name": "David Schultz",
+    "age": 116,
+    "address": {
+        "street": "Lopez Mills",
+        "city": "New Williamfurt",
+        "state": "Ohio",
+        "zip": "02113"
+    },
+    "contact": {
+        "phone": "+1-388-202-6424x3586",
+        "servicePhone": "800358884"
+    },
+    "birthday": "1909-09-12",
+    "ip": "28.231.202.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Our box smile other strong. Letter audience tell population staff.\nInternational carry American common until indeed cost. Expert indicate inside shoulder. Republican each common various store.",
+        "bio": "Congress feel save center. Page clear gas seven ahead cause really. Artist already of color economy different challenge."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
