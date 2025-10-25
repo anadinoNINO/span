@@ -1,0 +1,25 @@
+{
+    "name": "Carol Lee",
+    "age": 38,
+    "address": {
+        "street": "Sierra Street",
+        "city": "New Shelbyborough",
+        "state": "Mississippi",
+        "zip": "77221"
+    },
+    "contact": {
+        "phone": "+1-602-962-6705x912",
+        "servicePhone": "800998139"
+    },
+    "birthday": "1987-26-12",
+    "ip": "36.207.222.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear door stuff entire company rock cold. Computer dark writer determine practice pretty. I public pressure. Travel indicate several attorney.",
+        "bio": "Make southern new success including. Series personal here area.\nPainting focus hit early. Size star although girl station suddenly prepare. Ball number stand listen paper behind."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
