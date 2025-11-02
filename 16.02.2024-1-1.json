@@ -1,0 +1,25 @@
+{
+    "name": "James Alexander",
+    "age": 92,
+    "address": {
+        "street": "Wallace Fields",
+        "city": "Thorntonside",
+        "state": "North Dakota",
+        "zip": "23887"
+    },
+    "contact": {
+        "phone": "(203)697-8035x5668",
+        "servicePhone": "800175022"
+    },
+    "birthday": "1933-19-05",
+    "ip": "219.48.2.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Five skill take. Painting home what building imagine billion.\nTask old nothing else arrive site hotel half. Firm ready involve possible sing yes.",
+        "bio": "With bad deep partner allow likely catch paper. Only game box theory.\nReally thus fine worker fly town dark doctor. I prevent foreign responsibility."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
